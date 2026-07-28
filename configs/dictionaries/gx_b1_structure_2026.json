@@ -1,0 +1,1850 @@
+{
+  "source": "source.pdf",
+  "structure_code": "B1",
+  "structure_name": "B.1 林草湿荒现状数据库属性数据结构",
+  "printed_pages": "148-152",
+  "pdf_pages": "156-160",
+  "field_count": 184,
+  "fields": [
+    {
+      "number": 1,
+      "field_name": "BSM",
+      "label": "标识码",
+      "source_type": "字符型",
+      "length": 18,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 2,
+      "field_name": "YSDM",
+      "label": "要素代码",
+      "source_type": "字符型",
+      "length": 10,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 3,
+      "field_name": "TBYBH",
+      "label": "图斑预编号",
+      "source_type": "字符型",
+      "length": 8,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 4,
+      "field_name": "TBBH",
+      "label": "图斑编号",
+      "source_type": "字符型",
+      "length": 8,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 5,
+      "field_name": "DLBM",
+      "label": "地类编码",
+      "source_type": "字符型",
+      "length": 5,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 6,
+      "field_name": "DLMC",
+      "label": "地类名称",
+      "source_type": "字符型",
+      "length": 60,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 7,
+      "field_name": "QSXZ",
+      "label": "权属性质",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 8,
+      "field_name": "QSDWDM",
+      "label": "权属单位代码",
+      "source_type": "字符型",
+      "length": 19,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 9,
+      "field_name": "QSDWMC",
+      "label": "权属单位名称",
+      "source_type": "字符型",
+      "length": 60,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 10,
+      "field_name": "ZLDWDM",
+      "label": "坐落单位代码",
+      "source_type": "字符型",
+      "length": 19,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 11,
+      "field_name": "ZLDWMC",
+      "label": "坐落单位名称",
+      "source_type": "字符型",
+      "length": 60,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 12,
+      "field_name": "TBMJ",
+      "label": "图斑面积",
+      "source_type": "双精度",
+      "length": 18,
+      "decimal_places": 2,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 13,
+      "field_name": "KCDLBM",
+      "label": "扣除地类编码",
+      "source_type": "字符型",
+      "length": 5,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 14,
+      "field_name": "KCXS",
+      "label": "扣除地类系数",
+      "source_type": "浮点型",
+      "length": 6,
+      "decimal_places": 4,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 15,
+      "field_name": "KCMJ",
+      "label": "扣除地类面积",
+      "source_type": "双精度",
+      "length": 18,
+      "decimal_places": 2,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 16,
+      "field_name": "TBDLMJ",
+      "label": "图斑地类面积",
+      "source_type": "双精度",
+      "length": 18,
+      "decimal_places": 2,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 17,
+      "field_name": "GDLX",
+      "label": "耕地类型",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 18,
+      "field_name": "GDPDJB",
+      "label": "耕地坡度级别",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 19,
+      "field_name": "XXTBKD",
+      "label": "线性图斑宽度",
+      "source_type": "浮点型",
+      "length": 5,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 20,
+      "field_name": "TBXHDM",
+      "label": "图斑细化代码",
+      "source_type": "字符型",
+      "length": 4,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 21,
+      "field_name": "TBXHMC",
+      "label": "图斑细化名称",
+      "source_type": "字符型",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 22,
+      "field_name": "ZZSXDM",
+      "label": "种植属性代码",
+      "source_type": "字符型",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 23,
+      "field_name": "ZZSXMC",
+      "label": "种植属性名称",
+      "source_type": "字符型",
+      "length": 10,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 24,
+      "field_name": "GDDB",
+      "label": "耕地等别",
+      "source_type": "整型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 25,
+      "field_name": "FRDBS",
+      "label": "飞入地标识",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 26,
+      "field_name": "CZCSXM",
+      "label": "城镇村属性码",
+      "source_type": "字符型",
+      "length": 4,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 27,
+      "field_name": "SJNF",
+      "label": "数据年份",
+      "source_type": "整型",
+      "length": 4,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 28,
+      "field_name": "BZ",
+      "label": "国土备注",
+      "source_type": "字符型",
+      "length": 254,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 29,
+      "field_name": "SHENG",
+      "label": "省（区、市）",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 30,
+      "field_name": "XIAN",
+      "label": "县（市）",
+      "source_type": "字符型",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 31,
+      "field_name": "XIANG",
+      "label": "乡",
+      "source_type": "字符型",
+      "length": 9,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 32,
+      "field_name": "CUN",
+      "label": "村",
+      "source_type": "字符型",
+      "length": 12,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 33,
+      "field_name": "LIN_YE_JU",
+      "label": "林业局（场）",
+      "source_type": "字符型",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 34,
+      "field_name": "LIN_CHANG",
+      "label": "林场（分场）",
+      "source_type": "字符型",
+      "length": 9,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 35,
+      "field_name": "DI_MAO",
+      "label": "地貌",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 36,
+      "field_name": "HAI_BA",
+      "label": "海拔",
+      "source_type": "整型",
+      "length": 5,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 37,
+      "field_name": "PO_XIANG",
+      "label": "坡向",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 38,
+      "field_name": "PO_WEI",
+      "label": "坡位",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 39,
+      "field_name": "PO_DU",
+      "label": "坡度",
+      "source_type": "整型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 40,
+      "field_name": "TU_RANG_LX",
+      "label": "土壤类型（名称）",
+      "source_type": "字符型",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 148
+    },
+    {
+      "number": 41,
+      "field_name": "TU_CENG_HD",
+      "label": "土层厚度",
+      "source_type": "整型",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 42,
+      "field_name": "TU_RANG_ZD",
+      "label": "土壤质地",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 43,
+      "field_name": "LD_QS",
+      "label": "土地所有权属",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 44,
+      "field_name": "TDSYQS",
+      "label": "土地使用权属",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 45,
+      "field_name": "LIN_BAN",
+      "label": "林班",
+      "source_type": "字符型",
+      "length": 4,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 46,
+      "field_name": "XIAO_BAN",
+      "label": "小班号",
+      "source_type": "字符型",
+      "length": 5,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 47,
+      "field_name": "XBMJ",
+      "label": "小班面积",
+      "source_type": "双精度",
+      "length": 18,
+      "decimal_places": 2,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 48,
+      "field_name": "DI_LEI",
+      "label": "地类",
+      "source_type": "字符型",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 49,
+      "field_name": "ZBFGLX",
+      "label": "植被覆盖类型",
+      "source_type": "字符型",
+      "length": 5,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 50,
+      "field_name": "YOU_SHI_SZ",
+      "label": "优势树（灌）种",
+      "source_type": "字符型",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 51,
+      "field_name": "QI_YUAN",
+      "label": "起源",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 52,
+      "field_name": "LING_ZU",
+      "label": "龄组",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 53,
+      "field_name": "YU_BI_DU",
+      "label": "乔木郁闭度/灌木覆盖度",
+      "source_type": "双精度",
+      "length": 6,
+      "decimal_places": 2,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 54,
+      "field_name": "GMGD",
+      "label": "灌木盖度",
+      "source_type": "整型",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 55,
+      "field_name": "CBGD",
+      "label": "草本盖度",
+      "source_type": "整型",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 56,
+      "field_name": "PINGJUN_XJ",
+      "label": "平均胸径",
+      "source_type": "浮点型",
+      "length": 6,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 57,
+      "field_name": "PINGJUN_SG",
+      "label": "平均树高",
+      "source_type": "浮点型",
+      "length": 6,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 58,
+      "field_name": "MEI_GQ_ZS",
+      "label": "每公顷株数",
+      "source_type": "整型",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 59,
+      "field_name": "MEI_GQ_XJ",
+      "label": "每公顷蓄积",
+      "source_type": "双精度",
+      "length": 12,
+      "decimal_places": 2,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 60,
+      "field_name": "PINGJUN_NL",
+      "label": "平均年龄",
+      "source_type": "整型",
+      "length": 4,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 61,
+      "field_name": "HUO_LM_XJ",
+      "label": "蓄积量",
+      "source_type": "整型",
+      "length": 12,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 62,
+      "field_name": "SHENG_WU_L",
+      "label": "生物量",
+      "source_type": "整型",
+      "length": 12,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 63,
+      "field_name": "TAN_CHU_L",
+      "label": "碳储量",
+      "source_type": "整型",
+      "length": 12,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 64,
+      "field_name": "LMSYQS",
+      "label": "林木使用权属",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 65,
+      "field_name": "LMQS",
+      "label": "林木所有权属",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 66,
+      "field_name": "LY",
+      "label": "流域",
+      "source_type": "字符型",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "赋值",
+      "source_page": 149
+    },
+    {
+      "number": 67,
+      "field_name": "STQW",
+      "label": "生态区位",
+      "source_type": "字符型",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 68,
+      "field_name": "STQWMC",
+      "label": "生态区位名称",
+      "source_type": "字符型",
+      "length": 60,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 69,
+      "field_name": "LIN_ZHONG",
+      "label": "林种",
+      "source_type": "字符型",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 70,
+      "field_name": "SHUZHONG_ZC",
+      "label": "树种组成",
+      "source_type": "字符型",
+      "length": 16,
+      "decimal_places": 0,
+      "note": "根据实际情况填写，为选填项",
+      "source_page": 149
+    },
+    {
+      "number": 71,
+      "field_name": "SHI_QUAN_D",
+      "label": "事权等级",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 72,
+      "field_name": "GYL_BHLX",
+      "label": "公益林变化类型",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 73,
+      "field_name": "LDGL_LX",
+      "label": "林地管理类型",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "作为确定林地管理边界的参考",
+      "source_page": 149
+    },
+    {
+      "number": 74,
+      "field_name": "BH_DJ",
+      "label": "林地保护等级",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 75,
+      "field_name": "ZL_DJ",
+      "label": "林地质量等级",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 76,
+      "field_name": "CD_QY",
+      "label": "草原起源",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 77,
+      "field_name": "CY_FQ",
+      "label": "草原分区",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 78,
+      "field_name": "CD_L",
+      "label": "草原类",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 79,
+      "field_name": "CD_XING",
+      "label": "草原型",
+      "source_type": "字符型",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 80,
+      "field_name": "YS_CAOZ",
+      "label": "优势草种",
+      "source_type": "字符型",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 81,
+      "field_name": "CDGN",
+      "label": "功能类别",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 82,
+      "field_name": "ZB_JG",
+      "label": "植被结构",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 83,
+      "field_name": "XC_CL",
+      "label": "单位面积鲜草产量",
+      "source_type": "双精度",
+      "length": 8,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 84,
+      "field_name": "KSMCBL",
+      "label": "可食牧草比例",
+      "source_type": "双精度",
+      "length": 8,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 85,
+      "field_name": "XB_XCCL",
+      "label": "小班鲜草产量",
+      "source_type": "双精度",
+      "length": 8,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 149
+    },
+    {
+      "number": 86,
+      "field_name": "XB_GCCL",
+      "label": "小班干草产量",
+      "source_type": "双精度",
+      "length": 8,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 87,
+      "field_name": "XB_KSGCCL",
+      "label": "小班可食干牧草产量",
+      "source_type": "双精度",
+      "length": 8,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 88,
+      "field_name": "XB_KSXCCL",
+      "label": "小班可食鲜牧草产量",
+      "source_type": "双精度",
+      "length": 8,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 89,
+      "field_name": "CDLYFS",
+      "label": "利用方式",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 90,
+      "field_name": "FM_SHCH",
+      "label": "放牧时长",
+      "source_type": "整型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "单位 ：月",
+      "source_page": 150
+    },
+    {
+      "number": 91,
+      "field_name": "CYLB",
+      "label": "草原类别",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "作为划定基本草原的参考",
+      "source_page": 150
+    },
+    {
+      "number": 92,
+      "field_name": "LBMJ_BL",
+      "label": "裸斑面积比例",
+      "source_type": "整型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 93,
+      "field_name": "THLX",
+      "label": "草原退化类型",
+      "source_type": "字符串",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 94,
+      "field_name": "THCD",
+      "label": "草原退化程度",
+      "source_type": "字符串",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 95,
+      "field_name": "JM_PH",
+      "label": "禁牧与草畜平衡",
+      "source_type": "字符串",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 96,
+      "field_name": "CDGL_LX",
+      "label": "草原管理类型",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "作为划定草原管理边界的参考",
+      "source_page": 150
+    },
+    {
+      "number": 97,
+      "field_name": "ZYSD_BM",
+      "label": "重要湿地名称",
+      "source_type": "字符型",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 98,
+      "field_name": "BHDSX",
+      "label": "湿地保护形式",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 99,
+      "field_name": "BHDDM",
+      "label": "自然保护地名称",
+      "source_type": "字符型",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 100,
+      "field_name": "SD_DJ",
+      "label": "湿地管理分级",
+      "source_type": "字符型",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 101,
+      "field_name": "SDLYFS",
+      "label": "湿地利用方式",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 102,
+      "field_name": "SDWXZK",
+      "label": "受威胁状况",
+      "source_type": "字符型",
+      "length": 4,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 103,
+      "field_name": "SDGLLX",
+      "label": "湿地管理类型",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 104,
+      "field_name": "DCQLX",
+      "label": "荒漠调查区类型",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "荒漠化沙化石漠化",
+      "source_page": 150
+    },
+    {
+      "number": 105,
+      "field_name": "QHLX",
+      "label": "气候类型",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 106,
+      "field_name": "SHLX",
+      "label": "沙化类型",
+      "source_type": "字符型",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 107,
+      "field_name": "SHCD",
+      "label": "沙化程度",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 108,
+      "field_name": "SSSMSD",
+      "label": "所属沙漠沙地",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 109,
+      "field_name": "HMHLX",
+      "label": "荒漠化类型",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 110,
+      "field_name": "HMHCD",
+      "label": "荒漠化程度",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 111,
+      "field_name": "ZBGD",
+      "label": "植被总盖度",
+      "source_type": "整型",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 112,
+      "field_name": "TRLS",
+      "label": "基岩裸露度/土壤砾石含量",
+      "source_type": "浮点型",
+      "length": 5,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 113,
+      "field_name": "FSHD",
+      "label": "覆沙厚度",
+      "source_type": "浮点型",
+      "length": 5,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 114,
+      "field_name": "SQGD",
+      "label": "沙丘高度",
+      "source_type": "浮点型",
+      "length": 5,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 115,
+      "field_name": "QSG",
+      "label": "侵蚀沟面积比例",
+      "source_type": "浮点型",
+      "length": 5,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 116,
+      "field_name": "YJB",
+      "label": "盐碱斑占地率",
+      "source_type": "浮点型",
+      "length": 5,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 117,
+      "field_name": "ZWCLXJL",
+      "label": "作物产量下降率",
+      "source_type": "浮点型",
+      "length": 5,
+      "decimal_places": 1,
+      "note": "",
+      "source_page": 150
+    },
+    {
+      "number": 118,
+      "field_name": "ZWQML",
+      "label": "作物缺苗率",
+      "source_type": "浮点型",
+      "length": 5,
+      "decimal_places": 1,
+      "note": "荒漠化、沙化调查区域内耕地填写",
+      "source_page": 150
+    },
+    {
+      "number": 119,
+      "field_name": "ZWCL",
+      "label": "作物产量",
+      "source_type": "浮点型",
+      "length": 5,
+      "decimal_places": 0,
+      "note": "荒漠化、沙化调查区域内耕地填写",
+      "source_page": 150
+    },
+    {
+      "number": 120,
+      "field_name": "GGNL",
+      "label": "灌溉能力",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "荒漠化、沙化调查区域内耕地填写",
+      "source_page": 150
+    },
+    {
+      "number": 121,
+      "field_name": "NTLWHL",
+      "label": "农田林网化率",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "荒漠化、沙化调查区域内耕地填写",
+      "source_page": 150
+    },
+    {
+      "number": 122,
+      "field_name": "FSZK",
+      "label": "风蚀状况",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "沙化调查区域内填写",
+      "source_page": 150
+    },
+    {
+      "number": 123,
+      "field_name": "TRBCJG",
+      "label": "土壤表层结构",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "沙化调查区域内填写",
+      "source_page": 150
+    },
+    {
+      "number": 124,
+      "field_name": "KZLD",
+      "label": "荒漠化沙化可治理度",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "荒漠化、沙化调查区域填写",
+      "source_page": 150
+    },
+    {
+      "number": 125,
+      "field_name": "ZLCS",
+      "label": "治理措施",
+      "source_type": "字符型",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "荒漠化、沙化、石漠化调查区域填写",
+      "source_page": 150
+    },
+    {
+      "number": 126,
+      "field_name": "ZLCD",
+      "label": "治理程度",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "荒漠化、沙化、石漠化调查区域填写",
+      "source_page": 151
+    },
+    {
+      "number": 127,
+      "field_name": "SMHZK",
+      "label": "石漠化状况",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 151
+    },
+    {
+      "number": 128,
+      "field_name": "SMHCD",
+      "label": "石漠化程度",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 151
+    },
+    {
+      "number": 129,
+      "field_name": "SMHYBLX",
+      "label": "石漠化演变类型",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 151
+    },
+    {
+      "number": 130,
+      "field_name": "YRDM",
+      "label": "岩溶地貌",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 151
+    },
+    {
+      "number": 131,
+      "field_name": "HSBJ",
+      "label": "核实标记",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 151
+    },
+    {
+      "number": 132,
+      "field_name": "GFYD",
+      "label": "光伏用地标注",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 151
+    },
+    {
+      "number": 133,
+      "field_name": "DC_RY",
+      "label": "调查人员",
+      "source_type": "字符型",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 151
+    },
+    {
+      "number": 134,
+      "field_name": "DC_RQ",
+      "label": "调查日期",
+      "source_type": "字符型",
+      "length": 8,
+      "decimal_places": 0,
+      "note": "",
+      "source_page": 151
+    },
+    {
+      "number": 135,
+      "field_name": "XIANG_C",
+      "label": "乡（名称）",
+      "source_type": "字符串",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 136,
+      "field_name": "CUN_C",
+      "label": "村（名称）",
+      "source_type": "字符串",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 137,
+      "field_name": "LINCHANG_C",
+      "label": "林场 （名称）",
+      "source_type": "字符串",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 138,
+      "field_name": "FEN_CHANG",
+      "label": "分场/管理站",
+      "source_type": "字符串",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 139,
+      "field_name": "FENCHANG_C",
+      "label": "分场/管理站（名称）",
+      "source_type": "字符串",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 140,
+      "field_name": "GONG_QU",
+      "label": "工区",
+      "source_type": "字符串",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 141,
+      "field_name": "GY_LINBAN",
+      "label": "国有林班",
+      "source_type": "字符串",
+      "length": 4,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 142,
+      "field_name": "GY_XIAOBAN",
+      "label": "国有小班",
+      "source_type": "字符串",
+      "length": 5,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 143,
+      "field_name": "JT_QW",
+      "label": "交通区位",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 144,
+      "field_name": "DISASTER_C",
+      "label": "灾害等级",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 145,
+      "field_name": "DISPE",
+      "label": "灾害类型",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 146,
+      "field_name": "PINGJUN_DM",
+      "label": "每公顷断面积",
+      "source_type": "浮点型",
+      "length": 6,
+      "decimal_places": 1,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 147,
+      "field_name": "G_CHENG_LB",
+      "label": "工程类别",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 148,
+      "field_name": "SEN_LIN_LB",
+      "label": "森林类别",
+      "source_type": "字符型",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 149,
+      "field_name": "GJGYL_BHDJ",
+      "label": "国家级公益林保护等级",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 150,
+      "field_name": "LYFQ",
+      "label": "林地功能分区",
+      "source_type": "字符型",
+      "length": 10,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 151,
+      "field_name": "KE_JI_DU",
+      "label": "可及度",
+      "source_type": "字符串",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 152,
+      "field_name": "SSLX",
+      "label": "散生四旁类型",
+      "source_type": "字符串",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 153,
+      "field_name": "SSZYSZ",
+      "label": "散生/四旁主要树种",
+      "source_type": "整型",
+      "length": 4,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 154,
+      "field_name": "SSZZS",
+      "label": "散生/四旁总株数",
+      "source_type": "浮点型",
+      "length": 6,
+      "decimal_places": 1,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 155,
+      "field_name": "SSPJXJ",
+      "label": "散生/四旁平均胸径",
+      "source_type": "浮点型",
+      "length": 6,
+      "decimal_places": 1,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 156,
+      "field_name": "BSSZ",
+      "label": "伴生树种名称",
+      "source_type": "字符串",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 157,
+      "field_name": "BSSZQY",
+      "label": "伴生树种起源",
+      "source_type": "字符串",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 158,
+      "field_name": "BSSZNL",
+      "label": "伴生树种年龄",
+      "source_type": "整型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 159,
+      "field_name": "BSSZSG",
+      "label": "伴生树种平均树高",
+      "source_type": "浮点型",
+      "length": 6,
+      "decimal_places": 1,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 160,
+      "field_name": "BSSZPJXJ",
+      "label": "伴生树种平均胸径",
+      "source_type": "浮点型",
+      "length": 6,
+      "decimal_places": 1,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 161,
+      "field_name": "BSSZGQDM",
+      "label": "伴生树种公顷断面积",
+      "source_type": "浮点型",
+      "length": 6,
+      "decimal_places": 1,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 162,
+      "field_name": "BSSZGQZS",
+      "label": "伴生树种公顷株数",
+      "source_type": "整型",
+      "length": 4,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 163,
+      "field_name": "SLXJ",
+      "label": "森林蓄积",
+      "source_type": "双精度",
+      "length": 12,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 164,
+      "field_name": "YSSZXJ",
+      "label": "优势树种蓄积",
+      "source_type": "双精度",
+      "length": 12,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 165,
+      "field_name": "BSSZXJ",
+      "label": "伴生树种蓄积",
+      "source_type": "双精度",
+      "length": 12,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 166,
+      "field_name": "SSXJ",
+      "label": "散生四旁蓄积",
+      "source_type": "双精度",
+      "length": 12,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 167,
+      "field_name": "QUNLUO_JG",
+      "label": "群落结构",
+      "source_type": "字符串",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 168,
+      "field_name": "BHND",
+      "label": "变化年度",
+      "source_type": "字符串",
+      "length": 4,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 169,
+      "field_name": "LINCENG_JG",
+      "label": "林层结构",
+      "source_type": "字符串",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 170,
+      "field_name": "SZJG_LX",
+      "label": "树种结构类型",
+      "source_type": "字符串",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 151
+    },
+    {
+      "number": 171,
+      "field_name": "GYL_QLR",
+      "label": "公益林权利人",
+      "source_type": "字符串",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "广西新增，重点公益林必填",
+      "source_page": 152
+    },
+    {
+      "number": 172,
+      "field_name": "JYDW",
+      "label": "经营管理单位",
+      "source_type": "字符串",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "广西新增，重点公益林和落界天然商品林必填",
+      "source_page": 152
+    },
+    {
+      "number": 173,
+      "field_name": "GH_XY",
+      "label": "管护协议",
+      "source_type": "字符串",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "广西新增，重点公益林必填",
+      "source_page": 152
+    },
+    {
+      "number": 174,
+      "field_name": "TRL_FW",
+      "label": "是否天然商品林核实落界范围",
+      "source_type": "字符串",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 152
+    },
+    {
+      "number": 175,
+      "field_name": "SD_L",
+      "label": "湿地类",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 152
+    },
+    {
+      "number": 176,
+      "field_name": "SMHBHYY",
+      "label": "石漠化变化原因",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 152
+    },
+    {
+      "number": 177,
+      "field_name": "BYZBZ",
+      "label": "不一致标注",
+      "source_type": "字符型",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 152
+    },
+    {
+      "number": 178,
+      "field_name": "JJZWSZ",
+      "label": "经济作物树种",
+      "source_type": "字符串",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 152
+    },
+    {
+      "number": 179,
+      "field_name": "JJZWMJ",
+      "label": "经济作物面积",
+      "source_type": "双精度",
+      "length": 18,
+      "decimal_places": 4,
+      "note": "广西新增",
+      "source_page": 152
+    },
+    {
+      "number": 180,
+      "field_name": "JJZWGD",
+      "label": "经济作物高度",
+      "source_type": "浮点型",
+      "length": 6,
+      "decimal_places": 1,
+      "note": "广西新增",
+      "source_page": 152
+    },
+    {
+      "number": 181,
+      "field_name": "JJZWFGD",
+      "label": "经济作物履盖度",
+      "source_type": "浮点型",
+      "length": 6,
+      "decimal_places": 1,
+      "note": "广西新增",
+      "source_page": 152
+    },
+    {
+      "number": 182,
+      "field_name": "YZ_BHYY",
+      "label": "植被覆盖变化原因",
+      "source_type": "字符型",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 152
+    },
+    {
+      "number": 183,
+      "field_name": "BEIZHU",
+      "label": "备注",
+      "source_type": "字符型",
+      "length": 254,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 152
+    },
+    {
+      "number": 184,
+      "field_name": "BHYJ",
+      "label": "变化依据",
+      "source_type": "字符串",
+      "length": 254,
+      "decimal_places": 0,
+      "note": "广西新增",
+      "source_page": 152
+    }
+  ]
+}

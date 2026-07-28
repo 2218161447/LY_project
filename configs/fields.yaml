@@ -1,0 +1,151 @@
+source_view: v_report_base
+
+dimensions:
+  source_id:
+    label: 标识码
+    column: source_id
+    type: string
+    filter: false
+    export: true
+  xian:
+    label: 县
+    column: xian
+    type: string
+    filter: true
+    export: true
+  xiang:
+    label: 乡
+    column: xiang
+    type: string
+    filter: true
+    export: true
+  xiang_name:
+    label: 乡名称
+    column: xiang_name
+    type: string
+    filter: false
+    export: true
+  cun:
+    label: 村
+    column: cun
+    type: string
+    filter: true
+    export: true
+  cun_name:
+    label: 村名称
+    column: cun_name
+    type: string
+    filter: false
+    export: true
+  land_ownership:
+    label: 土地权属
+    column: land_ownership
+    type: string
+    filter: false
+    export: true
+    lookup:
+      "10": 国有
+      "20": 集体
+      "30": 个人
+  land_use_ownership:
+    label: 土地使用权属
+    column: land_use_ownership
+    type: string
+    filter: false
+    export: true
+  forest_ownership:
+    label: 林木权属
+    column: forest_ownership
+    type: string
+    filter: false
+    export: true
+  land_category_code:
+    label: 国土地类编码
+    column: land_category_code
+    type: string
+    filter: false
+    export: true
+  land_category_name:
+    label: 国土地类名称
+    column: land_category_name
+    type: string
+    filter: false
+    export: true
+  land_group:
+    label: 土地类型
+    column: land_group
+    type: string
+    filter: false
+    export: true
+  land_class_code:
+    label: 林草湿地类
+    column: land_class_code
+    type: string
+    filter: false
+    export: true
+  vegetation_cover_type:
+    label: 植被覆盖类型
+    column: vegetation_cover_type
+    type: string
+    filter: false
+    export: true
+  forest_type:
+    label: 林种
+    column: forest_type
+    type: string
+    filter: false
+    export: true
+  dominant_tree_species:
+    label: 优势树种
+    column: dominant_tree_species
+    type: string
+    filter: false
+    export: true
+  age_group:
+    label: 龄组
+    column: age_group
+    type: string
+    filter: false
+    export: true
+
+measures:
+  area:
+    label: 面积
+    column: area_ha
+    default_unit: ha
+    export: true
+    units:
+      ha:
+        label: 公顷
+        factor: 1
+      hundred_ha:
+        label: 百公顷
+        factor: 0.01
+      mu:
+        label: 亩
+        factor: 15
+  volume:
+    label: 蓄积
+    column: volume_m3
+    default_unit: m3
+    export: true
+    units:
+      m3:
+        label: 立方米
+        factor: 1
+      ten_thousand_m3:
+        label: 万立方米
+        factor: 0.0001
+  trees:
+    label: 株数
+    column: tree_count
+    default_unit: tree
+    export: true
+    units:
+      tree:
+        label: 株
+        factor: 1
+      ten_thousand_tree:
+        label: 万株
+        factor: 0.0001
+

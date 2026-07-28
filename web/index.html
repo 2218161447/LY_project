@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>林草资源数据与报表系统</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/app.css?v=26">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div>
+          <strong>林草资源平台</strong>
+          <small>数据管理与报表</small>
+        </div>
+      </div>
+      <nav class="nav-list" aria-label="系统导航">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">01</span>工作台</button>
+        <button class="nav-item" data-page="workspaces"><span class="nav-icon">02</span>数据管理</button>
+        <button class="nav-item" data-page="imports"><span class="nav-icon">03</span>数据导入</button>
+        <button class="nav-item" data-page="dictionary"><span class="nav-icon">04</span>数据字典</button>
+        <button class="nav-item" data-page="reports"><span class="nav-icon">05</span>报表</button>
+      </nav>
+      <div class="sidebar-footer">
+        <span class="status-dot"></span>
+        <span>本机服务</span>
+        <strong id="serviceStatus">检查中</strong>
+      </div>
+    </aside>
+
+    <div class="workspace-shell">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menuButton" title="展开导航" aria-label="展开导航">=</button>
+        <div class="topbar-actions">
+          <span id="globalStatus" class="topbar-status">正在加载</span>
+          <button class="button secondary" id="refreshButton">刷新</button>
+        </div>
+      </header>
+
+      <main id="pageContent" class="page-content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="toastRegion" class="toast-region" aria-live="polite"></div>
+
+  <dialog id="databaseDialog" class="dialog">
+    <form id="databaseForm">
+      <div class="dialog-header">
+        <h2 id="databaseDialogTitle">新建数据库</h2>
+        <button class="icon-button" type="button" data-close-dialog="databaseDialog" title="关闭" aria-label="关闭">x</button>
+      </div>
+      <input type="hidden" id="databaseOriginalName">
+      <label>SQLite 数据集代码
+        <input id="databaseName" required maxlength="64" pattern="[A-Za-z_][A-Za-z0-9_]*" placeholder="例如：linye_2024">
+        <span class="field-help" id="databaseNameHelp">只允许英文字母、数字和下划线，不能以数字开头</span>
+      </label>
+      <label>显示名称<input id="databaseDisplayName" required maxlength="200" placeholder="例如：2024 年林草资源库"></label>
+      <label>备注<textarea id="databaseDescription" rows="3" placeholder="记录地区、年度或数据用途"></textarea></label>
+      <div class="dialog-actions">
+        <button class="button secondary" type="button" data-close-dialog="databaseDialog">取消</button>
+        <button class="button primary" type="submit">保存</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="tableDialog" class="dialog">
+    <form id="tableForm">
+      <div class="dialog-header">
+        <h2 id="tableDialogTitle">新建数据表</h2>
+        <button class="icon-button" type="button" data-close-dialog="tableDialog" title="关闭" aria-label="关闭">x</button>
+      </div>
+      <input type="hidden" id="tableOriginalName">
+      <label>所属数据库<input id="tableDatabaseName" readonly></label>
+      <label>数据表名称
+        <input id="tableName" required maxlength="64" pattern="[A-Za-z_][A-Za-z0-9_]*" placeholder="例如：forest_resource_2024">
+        <span class="field-help" id="tableNameHelp">新表先创建为空白表，首次导入时按来源数据建立字段结构</span>
+      </label>
+      <label>表单名称<input id="tableDisplayName" required maxlength="200" placeholder="例如：林地资源调查表"></label>
+      <label>备注<textarea id="tableDescription" rows="3" placeholder="记录数据内容、阶段或来源"></textarea></label>
+      <div class="dialog-actions">
+        <button class="button secondary" type="button" data-close-dialog="tableDialog">取消</button>
+        <button class="button primary" type="submit">保存</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="reportBindingDialog" class="dialog">
+    <form id="reportBindingForm">
+      <div class="dialog-header">
+        <h2>保存绑定配置</h2>
+        <button class="icon-button" type="button" data-close-dialog="reportBindingDialog" title="关闭" aria-label="关闭">x</button>
+      </div>
+      <label>配置名称
+        <input id="reportBindingName" required maxlength="200" placeholder="例如：森林面积按权属统计">
+        <span class="field-help">使用相同名称保存时会更新原配置</span>
+      </label>
+      <label>默认数据源<input id="reportBindingSource" readonly></label>
+      <div class="dialog-actions">
+        <button class="button secondary" type="button" data-close-dialog="reportBindingDialog">取消</button>
+        <button class="button primary" type="submit">保存配置</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="dictionaryStructureDialog" class="dialog">
+    <form id="dictionaryStructureForm">
+      <div class="dialog-header">
+        <h2 id="dictionaryStructureDialogTitle">新增字段结构</h2>
+        <button class="icon-button" type="button" data-close-dialog="dictionaryStructureDialog" title="关闭" aria-label="关闭">x</button>
+      </div>
+      <input type="hidden" id="dictionaryStructureOriginalName">
+      <label>结构表代码
+        <input id="dictionaryStructureTableName" required maxlength="64" pattern="lcszy_[A-Za-z0-9_]+" placeholder="例如：lcszy_b2">
+        <span class="field-help">必须以 lcszy_ 开头；修改已有代码时需要再次确认</span>
+      </label>
+      <label>结构名称<input id="dictionaryStructureName" required maxlength="255" placeholder="例如：B.2 林草资源变化数据结构"></label>
+      <div class="dialog-actions">
+        <button class="button secondary" type="button" data-close-dialog="dictionaryStructureDialog">取消</button>
+        <button class="button primary" type="submit">保存</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="dictionaryFieldDialog" class="dialog wide-dialog">
+    <form id="dictionaryFieldForm">
+      <div class="dialog-header">
+        <h2 id="dictionaryFieldDialogTitle">新增结构字段</h2>
+        <button class="icon-button" type="button" data-close-dialog="dictionaryFieldDialog" title="关闭" aria-label="关闭">x</button>
+      </div>
+      <input type="hidden" id="dictionaryFieldOriginalName">
+      <label>所属结构<input id="dictionaryFieldStructure" readonly></label>
+      <div class="dictionary-form-grid">
+        <label>数据库字段
+          <input id="dictionaryFieldName" required maxlength="64" pattern="[A-Za-z_][A-Za-z0-9_]*" placeholder="例如：DLBM">
+        </label>
+        <label>中文名称/说明<input id="dictionaryFieldLabel" required maxlength="255" placeholder="例如：地类编码"></label>
+        <label>数据类型
+          <select id="dictionaryFieldDataType">
+            <option value="varchar">短文本 VARCHAR</option>
+            <option value="char">定长文本 CHAR</option>
+            <option value="text">长文本 TEXT</option>
+            <option value="integer">整数 INT</option>
+            <option value="bigint">大整数 BIGINT</option>
+            <option value="decimal">定点小数 DECIMAL</option>
+            <option value="double">浮点数 DOUBLE</option>
+            <option value="date">日期 DATE</option>
+            <option value="datetime">日期时间 DATETIME</option>
+            <option value="boolean">是/否 BOOLEAN</option>
+          </select>
+        </label>
+        <label id="dictionaryFieldLengthWrap">字符长度<input id="dictionaryFieldLength" type="number" min="1" max="10000" value="255"></label>
+        <label id="dictionaryFieldPrecisionWrap" hidden>数字精度<input id="dictionaryFieldPrecision" type="number" min="1" max="65" value="18"></label>
+        <label id="dictionaryFieldScaleWrap" hidden>小数位数<input id="dictionaryFieldScale" type="number" min="0" max="30" value="2"></label>
+        <label class="check-line dictionary-nullable"><input id="dictionaryFieldNullable" type="checkbox" checked>允许为空</label>
+      </div>
+      <div class="dialog-field">
+        <span class="field-label">关联代码字典（可选）</span>
+        <div id="dictionaryFieldTypeChoices" class="dialog-choice-grid"></div>
+        <span class="field-help">指定后，新导入字段可优先按此关系显示代码对应的中文含义。</span>
+      </div>
+      <div class="dialog-actions">
+        <button class="button secondary" type="button" data-close-dialog="dictionaryFieldDialog">取消</button>
+        <button class="button primary" type="submit">保存</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="dictionaryTypeDialog" class="dialog">
+    <form id="dictionaryTypeForm">
+      <div class="dialog-header">
+        <h2 id="dictionaryTypeDialogTitle">新增代码字典</h2>
+        <button class="icon-button" type="button" data-close-dialog="dictionaryTypeDialog" title="关闭" aria-label="关闭">x</button>
+      </div>
+      <input type="hidden" id="dictionaryTypeOriginalCode">
+      <label>字典类型编码
+        <input id="dictionaryTypeCode" required maxlength="50" pattern="[A-Za-z_][A-Za-z0-9_]*" placeholder="例如：DLBM">
+        <span class="field-help">通常与数据字段代码一致；修改已有编码时需要再次确认</span>
+      </label>
+      <label>字典名称<input id="dictionaryTypeName" required maxlength="100" placeholder="例如：土地类型"></label>
+      <label>备注<input id="dictionaryTypeNote" maxlength="255" placeholder="记录标准来源、版本或适用范围"></label>
+      <div class="dialog-actions">
+        <button class="button secondary" type="button" data-close-dialog="dictionaryTypeDialog">取消</button>
+        <button class="button primary" type="submit">保存</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="dictionaryItemDialog" class="dialog wide-dialog">
+    <form id="dictionaryItemForm">
+      <div class="dialog-header">
+        <h2 id="dictionaryItemDialogTitle">新增代码项</h2>
+        <button class="icon-button" type="button" data-close-dialog="dictionaryItemDialog" title="关闭" aria-label="关闭">x</button>
+      </div>
+      <input type="hidden" id="dictionaryItemOriginalCode">
+      <input type="hidden" id="dictionaryItemKind">
+      <label>所属字典<input id="dictionaryItemType" readonly></label>
+      <div class="dictionary-form-grid">
+        <label>代码<input id="dictionaryItemCode" required maxlength="50" placeholder="例如：0301"></label>
+        <label>中文含义<input id="dictionaryItemName" required maxlength="150" placeholder="例如：乔木林地"></label>
+        <label id="dictionaryItemParentWrap">上级代码
+          <select id="dictionaryItemParent"><option value="">无上级代码</option></select>
+        </label>
+        <label>排序号<input id="dictionaryItemSort" type="number" min="1" placeholder="留空时自动排在末尾"></label>
+      </div>
+      <div id="dictionaryUnitFields" class="dictionary-form-grid" hidden>
+        <label>原序号<input id="dictionaryItemSourceNo" type="number" min="1"></label>
+        <label>来源表<input id="dictionaryItemSourceTable" maxlength="10" placeholder="例如：C4"></label>
+        <label>所在行政区域<input id="dictionaryItemAdminRegion" maxlength="500"></label>
+        <label>单位/保护地类型<input id="dictionaryItemUnitType" maxlength="50"></label>
+        <label>保护区级别<input id="dictionaryItemProtectionLevel" maxlength="30"></label>
+        <label>主管部门<input id="dictionaryItemDepartment" maxlength="100"></label>
+      </div>
+      <label>备注<input id="dictionaryItemNote" maxlength="255" placeholder="记录标准来源或补充说明"></label>
+      <div class="dialog-actions">
+        <button class="button secondary" type="button" data-close-dialog="dictionaryItemDialog">取消</button>
+        <button class="button primary" type="submit">保存</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="deleteDialog" class="dialog">
+    <form id="deleteForm">
+      <div class="dialog-header">
+        <h2 id="deleteDialogTitle">确认删除</h2>
+        <button class="icon-button" type="button" data-close-dialog="deleteDialog" title="关闭" aria-label="关闭">x</button>
+      </div>
+      <div class="danger-message" id="deleteDialogMessage"></div>
+      <label>请输入 <code id="deleteExpectedName"></code> 确认
+        <input id="deleteConfirmation" required autocomplete="off" spellcheck="false">
+        <span class="field-help">名称必须完全一致，此操作不可撤销</span>
+      </label>
+      <div class="dialog-actions">
+        <button class="button secondary" type="button" data-close-dialog="deleteDialog">取消</button>
+        <button class="button danger" id="deleteConfirmButton" type="submit" disabled>永久删除</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="/static/app.js?v=62" defer></script>
+</body>
+</html>

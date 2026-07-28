@@ -1,0 +1,633 @@
+{
+  "source": "Export_Output_字段结构.txt",
+  "base_structure_code": "B1",
+  "name": "扩展字段",
+  "case_sensitive": false,
+  "field_count": 78,
+  "fields": [
+    {
+      "field_name": "WYID",
+      "label": "外业ID",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BG_DLBM",
+      "label": "对接后国土地类",
+      "source_type": "String",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "YDYHDLBM",
+      "label": "国土用地用海分类",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "SHI",
+      "label": "市",
+      "source_type": "String",
+      "length": 4,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_XIAO_BAN",
+      "label": "前小班号",
+      "source_type": "String",
+      "length": 5,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "XBMJ_GQ",
+      "label": "小班面积（公顷）",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "KZLLHTD",
+      "label": "可造林绿化土地",
+      "source_type": "String",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_ZBFGLX",
+      "label": "前期植被覆盖类型",
+      "source_type": "String",
+      "length": 4,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Y_YSSZ",
+      "label": "原优势树种代码",
+      "source_type": "String",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Y_YSSZBD",
+      "label": "前期优势树种代码",
+      "source_type": "String",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "DYYSSZ",
+      "label": "对应优势树种",
+      "source_type": "String",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Y_YUBIDU",
+      "label": "前期郁闭度",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "QGGD",
+      "label": "乔灌盖度",
+      "source_type": "Integer(Int16)",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Y_LDGL_LX",
+      "label": "原一张图林地管理类型",
+      "source_type": "String",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Y_LINGZU",
+      "label": "前期龄组",
+      "source_type": "String",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Y_PJXJ",
+      "label": "前期平均胸径",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "JKDJ",
+      "label": "草原健康等级",
+      "source_type": "String",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "NEW_SHLX",
+      "label": "新沙化类型",
+      "source_type": "String",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "NEW_SHCD",
+      "label": "新沙化程度",
+      "source_type": "String",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "NEW_HMHLX",
+      "label": "新荒漠化类型",
+      "source_type": "String",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "NEW_HMHCD",
+      "label": "新荒漠化程度",
+      "source_type": "String",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BHXFFS",
+      "label": "保护与修复方式",
+      "source_type": "String",
+      "length": 3,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "MUYAN",
+      "label": "母岩",
+      "source_type": "String",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "NEW_SMHZK",
+      "label": "新石漠化状况",
+      "source_type": "String",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "NEW_SMHCD",
+      "label": "新石漠化程度",
+      "source_type": "String",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "HSS_BHYY",
+      "label": "荒漠化沙化石漠化变化原因",
+      "source_type": "String",
+      "length": 2,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BEIZHU5",
+      "label": "荒漠化备注",
+      "source_type": "String",
+      "length": 254,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BEIZHU4",
+      "label": "沙化备注",
+      "source_type": "String",
+      "length": 254,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BEIZHU3",
+      "label": "石漠化备注",
+      "source_type": "String",
+      "length": 254,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BEIZHU2",
+      "label": "沙荒备注",
+      "source_type": "String",
+      "length": 254,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BEIZHU1",
+      "label": "基况备注",
+      "source_type": "String",
+      "length": 254,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "TGLX",
+      "label": "特灌类型",
+      "source_type": "String",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "GB_YSSZ_ZDM",
+      "label": "国标树种字典",
+      "source_type": "String",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "GX_BJ",
+      "label": "更新标记",
+      "source_type": "String",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "ZSMJ",
+      "label": "真实面积",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "ZJSFTG",
+      "label": "是否检查通过",
+      "source_type": "String",
+      "length": 1,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "SFHS",
+      "label": "是否核实",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "GB_YSSZ",
+      "label": "国标优势树种",
+      "source_type": "String",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "ZD_DC",
+      "label": "是否外业调查",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BHYY",
+      "label": "变化原因",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BYZTB",
+      "label": "不一致图斑标注",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BYZTBLX",
+      "label": "不一致图斑类型",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BYZJCBH",
+      "label": "不一致图斑监测编号",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BYZDLBM",
+      "label": "不一致图斑认定地类编码",
+      "source_type": "String",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BYZDLMC",
+      "label": "不一致图斑认定地类名称",
+      "source_type": "String",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BYZZBFGLX",
+      "label": "不一致图斑认定植被覆盖类型",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "XXTBBZ",
+      "label": "细小图斑标注",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BYZBH",
+      "label": "不一致图斑编号",
+      "source_type": "String",
+      "length": 20,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "YSBJ",
+      "label": "映射标记",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "PAN_NO_TB",
+      "label": "变化图斑编号",
+      "source_type": "Integer",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "SCZT",
+      "label": "上传状态",
+      "source_type": "String",
+      "length": 10,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "XHSZLX",
+      "label": "细化树种类型",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "XS_DI_LEI",
+      "label": "现实地类",
+      "source_type": "String",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "XS_YSSZ",
+      "label": "现实树种",
+      "source_type": "String",
+      "length": 6,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "XS_ZBFGLX",
+      "label": "现实植被覆盖类型",
+      "source_type": "String",
+      "length": 5,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "XS_PJNL",
+      "label": "现实平均年龄",
+      "source_type": "Integer(Int16)",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_PJXJ",
+      "label": "前平均胸径",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_PJSG",
+      "label": "前平均树高",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_PJNL",
+      "label": "前平均年龄",
+      "source_type": "Integer(Int16)",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_PJDM",
+      "label": "前平均断面",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_GQXJ",
+      "label": "前公顷蓄积",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_GQZS",
+      "label": "前公顷株数",
+      "source_type": "Integer",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_YSSZXJ",
+      "label": "前优势树种蓄积",
+      "source_type": "Integer",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_BSPJXJ",
+      "label": "前伴生平均胸径",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_BSPJSG",
+      "label": "前伴生平均树高",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_BSPJNL",
+      "label": "前伴生平均年龄",
+      "source_type": "Integer(Int16)",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_BSGQDM",
+      "label": "前伴生平均断面",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "BSGQXJ",
+      "label": "伴生公顷蓄积",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_BSGQZS",
+      "label": "前伴生公顷株数",
+      "source_type": "Integer(Int16)",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_BSSZXJ",
+      "label": "前伴生树种蓄积",
+      "source_type": "Integer",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_SLXJ",
+      "label": "前森林蓄积",
+      "source_type": "Integer",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "Q_HLMXJ",
+      "label": "前活立木总蓄积",
+      "source_type": "Integer",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "SFSMHD",
+      "label": "是否前期石漠化点位",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "SFSHD",
+      "label": "是否前期沙荒点位",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "SFPZ",
+      "label": "是否拍照",
+      "source_type": "String",
+      "length": 50,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "fld",
+      "label": "fld",
+      "source_type": "Integer(Int16)",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "SHAPE_Length",
+      "label": "SHAPE_Length",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    },
+    {
+      "field_name": "SHAPE_Area",
+      "label": "SHAPE_Area",
+      "source_type": "Real",
+      "length": 0,
+      "decimal_places": 0,
+      "note": "Export_Output 扩展字段"
+    }
+  ]
+}
